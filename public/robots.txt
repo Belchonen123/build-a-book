@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /sign-in
+Disallow: /sign-up
+
+Sitemap: https://buildabook.org/sitemap.xml

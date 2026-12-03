@@ -1,0 +1,9 @@
+[allowlist]
+description = "Ignore local-only environment and generated build artifacts"
+paths = [
+  '''(^|/)\.env\.local$''',
+  '''(^|/)\.env\.local\.notes$''',
+  '''(^|/)\.next/''',
+  '''(^|/)node_modules/''',
+  '''(^|/)package-lock\.json$''',
+]
